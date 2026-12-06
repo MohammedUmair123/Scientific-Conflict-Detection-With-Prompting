@@ -8,7 +8,7 @@ This project investigates whether Large Language Models can identify
 scientific conflicts between pairs of research papers using different
 prompting strategies.
 
-Three paper pairs from NLP, Software Engineering, and Cybersecurity
+Three paper pairs from Natural Language Processing, Software Engineering, and Cybersecurity
 were selected and manually annotated with gold-label JSON files.
 
 ## Prompting Strategies
