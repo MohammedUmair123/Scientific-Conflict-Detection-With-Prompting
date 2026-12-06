@@ -1,0 +1,7 @@
+Pair,Prompting Strategy,Conflict Type Correct,Claim Correct,Explanation Quality
+Pair 1,Zero-shot,No,No,3/5
+Pair 1,Structured,No,No,2/5
+Pair 2,Zero-shot,No,Yes,5/5
+Pair 2,Structured,No,Yes,5/5
+Pair 3,Zero-shot,No,Yes,4/5
+Pair 3,Structured,No,Yes,4/5
