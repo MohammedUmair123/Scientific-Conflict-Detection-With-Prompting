@@ -15,7 +15,7 @@ were selected and manually annotated with gold-label JSON files.
 1. Zero-shot prompting
 2. Structured prompting
 
-Both strategies were tested on the full text of all six papers.
+Both strategies were tested on all six papers.
 
 ## Project Structure
 - data/papers/          Original research papers (PDFs)
