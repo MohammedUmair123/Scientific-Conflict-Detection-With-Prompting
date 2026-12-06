@@ -1,4 +1,3 @@
-readme_content = """
 # Detecting Scientific Conflicts with Prompting
 
 ## Assignment
@@ -55,11 +54,3 @@ gold labels using:
 
 ## Model
 Gemini 3.5 Flash Lite
-"""
-
-readme_path = os.path.join(BASE_DIR, "README.md")
-
-with open(readme_path, "w", encoding="utf-8") as f:
-    f.write(readme_content)
-
-print("README created:", readme_path)
