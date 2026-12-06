@@ -1,0 +1,21 @@
+{
+    "pair_id": "pair3",
+    "domain": "Cybersecurity",
+    "paper_a": {
+        "title": "School of Phish: A Real-World Evaluation of Anti-Phishing Training",
+        "authors": "Ponnurangam Kumaraguru, Justin Cranshaw, Alessandro Acquisti, Lorrie Cranor, Jason Hong, Mary Ann Blair, Theodore Pham",
+        "year": 2009,
+        "doi_or_url": "https://doi.org/10.1145/1572532.1572536"
+    },
+    "paper_b": {
+        "title": "Understanding the Efficacy of Phishing Training in Practice",
+        "authors": "Grant Ho, Ariana Mirian, Elisa Luo, Khang Tong, Euyhyun Lee, Lin Liu, Christopher A. Longhurst, Christian Dameff, Stefan Savage, Geoffrey M. Voelker",
+        "year": 2025,
+        "doi_or_url": "https://doi.org/10.1109/SP61157.2025.00142"
+    },
+    "conflicting_claim": "Whether embedded anti-phishing training produces substantial and lasting reductions in users' susceptibility to phishing attacks in real-world settings.",
+    "conflict_type": "effect_size_disagreement",
+    "evidence_a": "Sections 4.1–4.2, Table 4 and Figure 3: In a 28-day field study involving 515 participants, users trained once or twice with PhishGuru showed lower phishing click rates on day 28 than the control group (27.0% and 32.5% versus 54.4%). The twice-trained group also submitted credentials less often than the once-trained group (14.7% versus 31.4%).",
+    "evidence_b": "Sections 5.2 and 6.1–6.2, Tables 2–5 and Figure 4: In an eight-month randomized controlled trial involving 19,789 healthcare employees, embedded training produced a 1.7% lower average failure rate than the control group (OR = 0.905, 95% CI: 0.863–0.950, p < 0.001). More than 75% of training sessions lasted under one minute, and completing multiple static trainings was associated with increased future failure likelihood (OR = 1.185, 95% CI: 1.110–1.266).",
+    "explanation": "Paper A reports substantial reductions in phishing clicks and credential submission following PhishGuru training, including benefits observed after 28 days. Paper B finds a much smaller practical reduction in phishing failure rates in a large organizational trial, alongside limited training engagement. The findings suggest a substantial difference in the observed effectiveness of embedded anti-phishing training, although the interventions and study conditions differ."
+}

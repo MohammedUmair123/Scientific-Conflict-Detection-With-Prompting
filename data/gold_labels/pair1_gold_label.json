@@ -1,0 +1,21 @@
+{
+    "pair_id": "pair1",
+    "domain": "Natural Language Processing",
+    "paper_a": {
+        "title": "The Effect of Scaling, Retrieval Augmentation and Form on the Factual Consistency of Language Models",
+        "authors": "Lovisa Hagström, Denitsa Saynova, Tobias Norlund, Moa Johansson, Richard Johansson",
+        "year": 2023,
+        "doi_or_url": "https://aclanthology.org/2023.emnlp-main.336/"
+    },
+    "paper_b": {
+        "title": "Evaluating the Retrieval Robustness of Large Language Models",
+        "authors": "Shuyang Cao, Karthik Radhakrishnan, David Rosenberg, Steven Lu, Pengxiang Cheng, Lu Wang, Shiyue Zhang",
+        "year": 2026,
+        "doi_or_url": "https://arxiv.org/abs/2505.21870"
+    },
+    "conflicting_claim": "Whether retrieval augmentation reliably improves factual consistency and performance across different evaluation settings.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Section 3.3, Table 1: Retrieval-augmented Atlas-base (330M) achieves 0.74 consistency and 0.80 accuracy on ParaRel*, outperforming the reported closed-book and non-retrieval baselines, including LLaMA-65B.",
+    "evidence_b": "Section 5.1, Figure 5: Retrieval robustness varies across tasks. The reported robustness is lower on long-form QA (WixQA), and imperfect or noisy retrieval can cause performance degradation.",
+    "explanation": "Paper A reports that retrieval augmentation improves factual consistency and accuracy in its evaluation. Paper B shows that the benefits of retrieval augmentation are not consistent across all tasks and retrieval conditions, with performance potentially degrading when retrieved information is imperfect. The difference highlights how evaluation methods and task conditions affect the observed benefits of retrieval augmentation."
+}
