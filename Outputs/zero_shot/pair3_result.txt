@@ -1,0 +1,7 @@
+```json
+{
+  "conflicting_claim": "Paper A claims that embedded anti-phishing training (PhishGuru) effectively promotes long-term retention and reduces users' susceptibility to phishing over time, whereas Paper B claims that embedded anti-phishing training programs offer limited value and are unlikely to provide significant practical protection against phishing risks in real-world deployments.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A evaluates its embedded training system through a real-world study and concludes that training leads to significant, long-lasting improvements in users' ability to avoid phishing attacks without increasing false positives. In contrast, Paper B conducts a large-scale randomized controlled trial on embedded phishing training and concludes that such training efforts offer negligible practical value, showing minimal absolute difference in failure rates and noting that repeated training can even correlate with worse outcomes. Thus, the two papers present contradictory results regarding the overall efficacy of embedded phishing training in real-world settings."
+}
+```
