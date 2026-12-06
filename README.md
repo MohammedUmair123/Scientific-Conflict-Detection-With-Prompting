@@ -18,11 +18,27 @@ were selected and manually annotated with gold-label JSON files.
 Both strategies were tested on all six papers.
 
 ## Project Structure
-- data/papers/          Original research papers (PDFs)
-- data/gold_labels/     Three manually prepared gold-label JSON files
-- outputs/zero_shot/    Zero-shot model outputs
-- outputs/structured/  Structured prompting outputs
-- results/             Evaluation results
+
+```text
+Scientific-Conflict-Detection-With-Prompting/
+│
+├── Papers/                              # Original research papers (PDFs)
+│
+├── gold_labels/                         # Three manually prepared gold-label JSON files
+│
+├── Outputs/
+│   ├── Zero-Shot-Prompting/             # Outputs generated using zero-shot prompting
+│   └── Structured-Prompting/            # Outputs generated using structured prompting
+│
+├── Results/                             # Evaluation results (CSV)
+│
+├── Report/                              # Assignment report
+│
+├── Detecting_Scientific_Conflicts_with_Prompting.ipynb
+│                                        # Main Google Colab notebook
+│
+└── README.md                            # Project documentation
+```
 
 ## Requirements
 - Python 3
