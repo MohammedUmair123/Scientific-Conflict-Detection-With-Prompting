@@ -33,7 +33,7 @@ Both strategies were tested on the full text of all six papers.
 
 ## API Key
 A Gemini API key is required.
-In Google Colab, add it to Secrets using the name GEMINI_API_KEY.
+In Google Colab, add it to Secrets using the name GEMINI_API_KEY. This is the only one thing you needed to run this repo along with 6 Research papers. 
 
 ## Reproducing the Results
 1. Open the notebook in Google Colab.
